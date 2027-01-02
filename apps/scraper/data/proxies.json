@@ -1,7 +1,7 @@
 [
   {
-    "link": "tg://proxy?server=85.133.194.12&port=2020&secret=00000000000000000000000000000000",
-    "ping": 106,
+    "link": "tg://proxy?server=72.56.94.135&port=9443&secret=58737358dee675be48618b79ece66f8c",
+    "ping": 109,
     "isAlive": true
   },
   {
@@ -10,17 +10,57 @@
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=72.56.94.135&port=9443&secret=58737358dee675be48618b79ece66f8c",
+    "link": "tg://proxy?server=213.207.241.14&port=8443&secret=1603010200010001fc030386e24c3add",
+    "ping": 110,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=91.234.147.28&port=443&secret=00000000000000000000000000000000",
+    "ping": 111,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 111,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.200.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "ping": 112,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=85.133.194.15&port=2020&secret=00000000000000000000000000000000",
-    "ping": 112,
+    "link": "tg://proxy?server=87.248.144.188&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 113,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=194.60.228.55&port=2096&secret=dd79e344818749bd7ac519130220c25d09",
+    "link": "tg://proxy?server=62.60.184.98&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 113,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 113,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 113,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 113,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=194.120.230.120&port=443&secret=dd79e7010200010007f0030386e24c3add",
+    "ping": 113,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=87.248.144.254&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "ping": 113,
     "isAlive": true
   },
@@ -30,127 +70,97 @@
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=85.133.200.154&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=85.133.196.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
     "ping": 114,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=87.248.144.249&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
     "ping": 114,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=85.133.200.73&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 114,
+    "link": "tg://proxy?server=194.60.228.51&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 115,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=87.248.144.188&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=62.60.184.218&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 115,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.200.46&port=8880&secret=dd1603010200010001fc030386e24c3add",
     "ping": 116,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=85.133.219.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
     "ping": 116,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 116,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.224.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 116,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=62.60.184.207&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
     "ping": 116,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=85.133.200.199&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 116,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 116,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.194.9&port=2020&secret=00000000000000000000000000000000",
     "ping": 117,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 118,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=87.248.144.92&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 118,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 118,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 118,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=62.60.223.55&port=8080&secret=104462821249bd7ac519130220c25d09",
-    "ping": 118,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.200.46&port=8880&secret=dd1603010200010001fc030386e24c3add",
-    "ping": 119,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=87.248.144.254&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 119,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=91.234.147.28&port=443&secret=00000000000000000000000000000000",
-    "ping": 119,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.200.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 119,
-    "isAlive": true
-  },
-  {
     "link": "tg://proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09",
+    "ping": 117,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=194.60.228.55&port=2096&secret=dd79e344818749bd7ac519130220c25d09",
+    "ping": 118,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.224.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 118,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=194.60.228.55&port=2096&secret=dd79e344818749bd7ac519130c25d09",
     "ping": 119,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=87.248.144.49&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=85.133.200.42&port=8880&secret=dd79e344818749bd7ac519130220c25d09",
+    "ping": 119,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.199.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
     "ping": 120,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=85.133.200.130&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "ping": 120,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=62.60.184.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
     "ping": 120,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=85.133.199.20&port=8443&secret=104462821249bd7ac519130220c25d09",
+    "link": "tg://proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 120,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=87.248.144.152&port=8880&secret=dd1603010200010001fc030386e24c3add",
+    "ping": 121,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=87.248.144.249&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "ping": 121,
     "isAlive": true
   },
@@ -160,102 +170,77 @@
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=85.133.200.42&port=8880&secret=dd79e344818749bd7ac519130220c25d09",
+    "link": "tg://proxy?server=85.133.200.200&port=8880&secret=104462821249bd7ac519130220c25d09",
     "ping": 121,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 121,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.200.85&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 121,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=194.120.230.120&port=443&secret=dd79e7010200010007f0030386e24c3add",
     "ping": 122,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.200.132&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 122,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=62.60.184.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 122,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=62.60.184.218&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 122,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.196.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 123,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=194.60.228.55&port=2096&secret=dd79e344818749bd7ac519130c25d09",
-    "ping": 123,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=213.207.241.14&port=8443&secret=1603010200010001fc030386e24c3add",
-    "ping": 123,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=87.248.144.18&port=2096&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 124,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.199.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 124,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=87.248.144.49&port=2096&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 124,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.200.200&port=8880&secret=104462821249bd7ac519130220c25d09",
-    "ping": 124,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 124,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=87.248.144.152&port=8880&secret=dd1603010200010001fc030386e24c3add",
-    "ping": 125,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=85.133.200.130&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 125,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=62.60.184.207&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 125,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=194.60.228.93&port=8880&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 126,
+    "ping": 123,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=62.60.184.184&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 123,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=194.60.228.136&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk",
+    "ping": 124,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=194.60.228.93&port=8880&secret=79e344818749bd7ac519130220c25d09",
+    "ping": 124,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.199.20&port=8443&secret=104462821249bd7ac519130220c25d09",
+    "ping": 124,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 124,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.200.73&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 124,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.200.85&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 124,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 124,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=87.248.144.49&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 125,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=87.248.144.18&port=2096&secret=79e344818749bd7ac519130220c25d09",
+    "ping": 125,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 125,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=62.60.184.133&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
     "ping": 126,
     "isAlive": true
   },
@@ -265,33 +250,43 @@
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=194.60.228.51&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "ping": 127,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=87.248.144.81&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 127,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.200.132&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 127,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.200.154&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 128,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 128,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=5.75.200.199&port=8443&secret=eea2c8021b23509aa5acc0c4c0a836d6be646c2e676f6f676c652e636f6d",
-    "ping": 127,
+    "ping": 130,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=194.60.228.136&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk",
+    "link": "tg://proxy?server=62.60.223.55&port=8080&secret=104462821249bd7ac519130220c25d09",
     "ping": 131,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=62.60.184.133&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 134,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=135.181.74.183&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-    "ping": 143,
-    "isAlive": true
-  },
-  {
     "link": "tg://proxy?server=day.lavazem4.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 151,
+    "ping": 154,
     "isAlive": true
   },
   {
@@ -300,63 +295,38 @@
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=zendebad.damavand.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 168,
+    "link": "tg://proxy?server=silver.ciaude.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 178,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=silver.ciaude.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 180,
+    "link": "tg://proxy?server=85.133.194.12&port=2020&secret=00000000000000000000000000000000",
+    "ping": 181,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.194.9&port=2020&secret=00000000000000000000000000000000",
+    "ping": 216,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=irogallery.golgoli1.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 186,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=api.mangoseason5.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 186,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=hadaf.golgoli2.co.uk&port=2053&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 197,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=new2.lambforkebeb.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 209,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=craft.malavanann.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 218,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=dokhtar.nanaz.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 239,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 240,
+    "ping": 223,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=pro.khoorshid.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 243,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=faq.slamawna.info&port=444&secret=dd41b712fe12019c64e281bcb6aeccded7",
     "ping": 259,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=irimo.zendrip.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 261,
+    "link": "tg://proxy?server=dokhtar.nanaz.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 260,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 264,
     "isAlive": true
   },
   {
@@ -365,272 +335,292 @@
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=nasho.poolaki.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 280,
+    "link": "tg://proxy?server=faq.slamawna.info&port=444&secret=dd41b712fe12019c64e281bcb6aeccded7",
+    "ping": 267,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=eyiran33.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 283,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=bad.nisti.co.uk&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 289,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=winter.lavazem2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=zendebad.damavand.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "ping": 290,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=3etare.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 299,
+    "link": "tg://proxy?server=winter.lavazem2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 291,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=tg4.quki-hub.com&port=9443&secret=58737358dee675be48618b79ece66f8c",
-    "ping": 302,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=haji.estabonita.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 303,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=Lashboy.muzanesghy.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 304,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=new.nikkhah.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 307,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=nooshabe.mikhay.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 308,
+    "link": "tg://proxy?server=craft.malavanann.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 305,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=plus.khorshid.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 310,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=Lashboy.muzanesghy.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
     "ping": 311,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=perfect.lavazem3.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 316,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=web.mangoseason7.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 320,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=lol-lock.godserver52.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 321,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=digi.golgoli2.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 322,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=pesar.nanaz.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 329,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=AZADI.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 330,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=joje.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 330,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=shoes.golgoli2.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 330,
-    "isAlive": true
-  },
-  {
     "link": "tg://proxy?server=wolverhampton.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 330,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=syntax.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add",
-    "ping": 331,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=epmc.zendrip.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 333,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=bia.nisti.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 340,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=eyiran.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 342,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=flux.lavazemi5.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 346,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=tabestan.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 347,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=star.talebi.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 354,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=do.goodrat.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 354,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=leomessi.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 363,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=eyiran35.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 372,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=silnet.varfootball.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 380,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=web.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 388,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=napoli.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 389,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=ir.closcloud.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 390,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=server63.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 393,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=LONDON.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 400,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=reyhoon.shambelile.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 400,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=000i9.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 411,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=hmde.easytome.net&port=443&secret=dd67fcdfeed6f4259b633d304a2db18d1b",
-    "ping": 413,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=noh.anotelinopalk.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 414,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=tassian.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 442,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=math-test.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add",
-    "ping": 445,
-    "isAlive": true
-  },
-  {
-    "link": "tg://proxy?server=server83.esantion.info&port=2020&secret=00000000000000000000000000000000",
-    "ping": 456,
+    "ping": 339,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=mizan.ricebr.ir&port=8443&secret=1603010200010001fc030386e24c3add",
-    "ping": 470,
+    "ping": 340,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=yhd7d7g.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09",
-    "ping": 527,
+    "link": "tg://proxy?server=noh.anotelinopalk.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 353,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=perfect.lavazem3.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09",
+    "ping": 358,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=reyhoon.shambelile.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 358,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=haji.estabonita.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 368,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=731.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 588,
+    "ping": 387,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=scofield.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add",
-    "ping": 617,
+    "link": "tg://proxy?server=bia.nisti.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 393,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=d877h.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "ping": 916,
+    "link": "tg://proxy?server=web.mangoseason7.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 404,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 1138,
+    "link": "tg://proxy?server=hadaf.golgoli2.co.uk&port=2053&secret=79e344818749bd7ac519130220c25d09",
+    "ping": 411,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=85.133.219.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 1138,
+    "link": "tg://proxy?server=syntax.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add",
+    "ping": 418,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=62.60.184.98&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 1146,
+    "link": "tg://proxy?server=tabestan.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+    "ping": 435,
     "isAlive": true
   },
   {
-    "link": "tg://proxy?server=87.248.144.81&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 1156,
+    "link": "tg://proxy?server=server83.esantion.info&port=2020&secret=00000000000000000000000000000000",
+    "ping": 450,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=lol-lock.godserver52.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+    "ping": 468,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=irimo.zendrip.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 471,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=math-test.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add",
+    "ping": 492,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=3etare.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 502,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=bad.nisti.co.uk&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 508,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=new2.lambforkebeb.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09",
+    "ping": 515,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=eyiran35.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+    "ping": 519,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=epmc.zendrip.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 533,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=tg4.quki-hub.com&port=9443&secret=58737358dee675be48618b79ece66f8c",
+    "ping": 550,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=ir.closcloud.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09",
+    "ping": 559,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=digi.golgoli2.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 560,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=nooshabe.mikhay.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 562,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=eyiran.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+    "ping": 567,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=shoes.golgoli2.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 570,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=joje.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+    "ping": 575,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=LONDON.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+    "ping": 578,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=flux.lavazemi5.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 581,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=bale.foltmeingop.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 2364,
+    "ping": 581,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=new.nikkhah.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 586,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=napoli.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+    "ping": 588,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=nasho.poolaki.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 600,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=pesar.nanaz.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "ping": 614,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=AZADI.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+    "ping": 625,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=hmde.easytome.net&port=443&secret=dd67fcdfeed6f4259b633d304a2db18d1b",
+    "ping": 639,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=star.talebi.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 658,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=silnet.varfootball.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 680,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=tassian.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+    "ping": 687,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=leomessi.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+    "ping": 687,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=server63.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+    "ping": 700,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=do.goodrat.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 735,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=000i9.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+    "ping": 748,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=web.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+    "ping": 887,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=d877h.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+    "ping": 970,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=scofield.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add",
+    "ping": 1119,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=yhd7d7g.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09",
+    "ping": 1360,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=eyiran33.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+    "ping": 1799,
+    "isAlive": true
+  },
+  {
+    "link": "tg://proxy?server=85.133.194.15&port=2020&secret=00000000000000000000000000000000",
+    "ping": 2258,
     "isAlive": true
   },
   {
     "link": "tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+    "ping": -1,
+    "isAlive": false
+  },
+  {
+    "link": "tg://proxy?server=87.248.144.92&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "ping": -1,
     "isAlive": false
   },
@@ -646,6 +636,16 @@
   },
   {
     "link": "tg://proxy?server=proxy-cf1f540c.abaszadeh.cc&port=2096&secret=dd5b1fcbe181cf94842af4d41f5e6b48b0",
+    "ping": -1,
+    "isAlive": false
+  },
+  {
+    "link": "tg://proxy?server=135.181.74.183&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
+    "ping": -1,
+    "isAlive": false
+  },
+  {
+    "link": "tg://proxy?server=api.mangoseason5.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "ping": -1,
     "isAlive": false
   },
